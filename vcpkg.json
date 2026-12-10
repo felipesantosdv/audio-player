@@ -2,7 +2,11 @@
   "dependencies": [
     "fmt",
     "glfw3",
-    "imgui",
-    "miniaudio"
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    },
+    "miniaudio",
+    "nativefiledialog-extended"
   ]
 }
